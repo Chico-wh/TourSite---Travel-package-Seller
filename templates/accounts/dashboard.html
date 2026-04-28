@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+        }
+        .sidebar {
+            width: 250px;
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            height: 100vh;
+        }
+        .sidebar a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin: 10px 0;
+        }
+        .sidebar a:hover {
+            background-color: #555;
+            padding: 5px;
+        }
+        .main-content {
+            flex-grow: 1;
+            padding: 20px;
+        }
+        .header {
+            background-color: #f4f4f4;
+            padding: 10px 20px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Menu</h2>
+        <a href="#">Página Inicial</a>
+        <a href="#">Relatórios</a>
+        <a href="#">Configurações</a>
+        <a href="#">Ajuda</a>
+        <a href="{%url 'accounts:logout'%}">Logout</a>
+    </div>
+    <div class="main-content">
+        <div class="header">
+            <h1>Ola {{user.First_name}}</h1>
+        </div>
+        <div>
+            <h2>Resumo</h2>
+            <p>Aqui você pode ver as informações importantes em um só lugar.</p>
+            <!-- Insira gráficos, tabelas ou outras informações relevantes aqui -->
+        </div>
+    </div>
+</body>
+</html>
